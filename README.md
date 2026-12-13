@@ -1,7 +1,18 @@
-- 👋 Hi, I’m @ubaidxmughal
-- 👀 I’m interested in software development, fitness, and exploring new technologies.
-- 🌱 I’m currently learning Flutter and improving my skills in mobile app development.
-- 💞️ I’m looking to collaborate on Flutter projects, web development (Next.js, React, Node.js, Express, MongoDB), and open-source contributions.
-- 📫 How to reach me: You can contact me via email at ubaidwaseem9@gmail.com or connect with me on [LinkedIn](https://www.linkedin.com/in/mubaidwaseem/).
-- 😄 Pronouns: He/Him
-- ⚡ Fun fact: I love going to the gym and staying fit. Additionally, I have a background in web development, including technologies like HTML, CSS, and JavaScript.
+## Hi, I'm Ubaid
+
+Senior Lead Developer at Techanzy Limited, based in Lahore. I build scalable SaaS products and AI-powered applications, and lately most of my work is agentic AI: multi-agent systems, voice agents, and agents that use a browser or a computer.
+
+**What I work with**
+
+- Frontend: Next.js, React, Tailwind CSS
+- Mobile: Flutter
+- Backend: Python, Django, FastAPI
+- Data: PostgreSQL, MongoDB, Supabase
+- AI and agents: LLMs, LangChain, CrewAI, Deep Agents, Composio, Browser Use, Computer Use
+- Voice AI: Vapi, Retell
+- Cloud: Azure Functions, Kubernetes, Docker
+
+**Reach me**
+
+- LinkedIn: [linkedin.com/in/mubaidwaseem](https://www.linkedin.com/in/mubaidwaseem/)
+- Email: ubaidwaseem9@gmail.com
